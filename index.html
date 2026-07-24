@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>AULA FERRETERA</title>
+<link rel="icon" href="LOGO.jpg" type="image/jpeg">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <main class="contenedor">
+    <h1 class="titulo titulo-principal">AULA FERRETERA</h1>
+    <h2 class="titulo titulo-secundaria">Buscador de Distribuidores <span class="titulo-marca">Progresol</span></h2>
+    <p class="subtitulo subtitulo-blanco">Escribe un distrito, provincia, departamento o un lugar cercano</p>
+
+    <div class="encabezado-info">
+      <a class="boton-whatsapp-principal" href="https://wa.me/51927337293" target="_blank" rel="noopener noreferrer">
+        📲 Más información
+      </a>
+    </div>
+
+    <form id="form-busqueda" class="caja-busqueda" autocomplete="off">
+      <input
+        type="text"
+        id="input-busqueda"
+        placeholder="Ej: Progresol en Ate, o cerca del Jockey Plaza"
+        aria-label="Buscar distribuidor Progresol"
+      >
+      <button type="submit" id="btn-buscar">Buscar</button>
+    </form>
+
+    <section id="area-resultados" class="area-resultados">
+      <p class="mensaje-inicial">Escribe tu búsqueda y presiona "Buscar" 🔎</p>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
